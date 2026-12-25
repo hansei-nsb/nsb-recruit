@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { expect, userEvent, within } from "storybook/test";
 import {
   Accordion,
   AccordionContent,
@@ -32,4 +33,16 @@ export const FAQ: Story = {
       </AccordionItem>
     </Accordion>
   ),
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const secondTrigger = canvas.getByRole("button", {
+      name: /초보자도 지원할 수 있나요/i,
+    });
+    await expect(secondTrigger).toHaveAttribute("aria-expanded", "false");
+    await userEvent.click(secondTrigger);
+    await expect(secondTrigger).toHaveAttribute("aria-expanded", "true");
+    await expect(
+      canvas.getByText(/열정만 있다면 선배들과 함께 기초부터 배울 수 있습니다/i)
+    ).toBeVisible();
+  },
 };
