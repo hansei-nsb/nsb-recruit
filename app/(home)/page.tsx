@@ -54,7 +54,13 @@ export default function Page() {
         <div className="grid w-full grid-cols-1 lg:grid-cols-3 items-stretch justify-center gap-4 lg:gap-6">
           <Card>
             <CardHeader className="flex flex-col items-center">
-              <Image src={aws} alt="aws" className="my-3.5" />
+              <div className="flex h-20 w-20 items-center justify-center rounded-2xl border border-border bg-muted p-3">
+                <Image
+                  src={aws}
+                  alt="AWS 클라우드 아이콘"
+                  className="h-auto w-14 brightness-0 dark:invert"
+                />
+              </div>
             </CardHeader>
             <CardContent className="flex flex-col items-center">
               <h3 className="text-xl font-bold ">Cloud</h3>
@@ -66,7 +72,13 @@ export default function Page() {
 
           <Card>
             <CardHeader className="flex flex-col items-center">
-              <Image src={person} alt="person" />
+              <div className="flex h-20 w-20 items-center justify-center rounded-2xl border border-border bg-muted p-3">
+                <Image
+                  src={person}
+                  alt="네트워킹 아이콘"
+                  className="h-12 w-12 object-contain brightness-0 dark:invert"
+                />
+              </div>
             </CardHeader>
             <CardContent className="flex flex-col items-center">
               <h3 className="text-xl font-bold ">네트워킹</h3>
@@ -78,7 +90,13 @@ export default function Page() {
 
           <Card>
             <CardHeader className="flex flex-col items-center">
-              <Image src={laptop} alt="laptop" />
+              <div className="flex h-20 w-20 items-center justify-center rounded-2xl border border-border bg-muted p-3">
+                <Image
+                  src={laptop}
+                  alt="컴퓨터 시스템 아이콘"
+                  className="h-12 w-12 object-contain brightness-0 dark:invert"
+                />
+              </div>
             </CardHeader>
             <CardContent className="flex flex-col items-center">
               <h3 className="text-xl font-bold  ">컴퓨터 시스템</h3>
